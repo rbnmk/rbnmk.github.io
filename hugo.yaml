@@ -57,7 +57,7 @@ params:
   tocopen: false
 
   editPost:
-    URL: "https://github.com/rbnmk/rbnmk.github.io/content"
+    URL: "https://github.com/rbnmk/rbnmk.github.io/edit/main/content"
     Text: "Suggest Changes" # edit text
     appendFilePath: true # to append file path to Edit link
 

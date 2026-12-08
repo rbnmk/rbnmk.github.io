@@ -37,7 +37,7 @@ Now let's fix this:
 
 If you look at the modules in your Automation account via the portal you can filter on the module type: 'Custom', if you see any 'Az.' modules there that could be outdated. 
 
-![azure-modules](../../assets/images/automation_custom_modules.png)
+![azure-modules](images/automation_custom_modules.png)
 {: .full}
 
 
@@ -46,7 +46,7 @@ As you can see mine were not updated since february. In order to fix this you ca
 Please only use this script if you know what you are doing!
 {: .notice--danger}
 
-<script src="https://gist.github.com/rbnmk/40f72114a85baaf34b840ba9478d4ecc.js"></script>
+[View the PowerShell one-liner on GitHub Gist](https://gist.github.com/rbnmk/40f72114a85baaf34b840ba9478d4ecc).
 
 Last but not least just use the Update Az Modules button in the portal to restore all the removed modules to a working state and probably a succeeding runbook again!
 

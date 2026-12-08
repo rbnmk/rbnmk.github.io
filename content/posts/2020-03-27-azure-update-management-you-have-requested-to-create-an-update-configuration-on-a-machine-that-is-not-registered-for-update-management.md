@@ -31,4 +31,4 @@ Some things to keep in mind before running the script:
 
 If you have any questions let me know in the comments!
 
-The most recent script can be found in my <a href="https://github.com/rbnmk/PowerShell/blob/master/Clear-LocalHybridWorkerConfiguration.ps1" target="_blank" rel="noreferrer noopener">Github repo</a>.
+The most recent script can be found in my [GitHub repo](https://github.com/rbnmk/PowerShell/blob/master/Clear-LocalHybridWorkerConfiguration.ps1).
