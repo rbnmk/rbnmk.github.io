@@ -1,5 +1,5 @@
 baseURL: https://rbnmk.github.io/
-languageCode: en-us
+locale: en-US
 title: RBNMK
 theme: ["PaperMod"]
 
